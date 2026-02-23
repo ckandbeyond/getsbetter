@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(ls:*)",
+      "Bash(mdls:*)",
+      "Bash(python3:*)",
+      "Bash(tail:*)",
+      "Bash(/tmp/pdf_env/bin/python3:*)",
+      "Bash(which firebase:*)",
+      "Bash(echo firebase CLI not found:*)",
+      "Bash(node:*)",
+      "Bash(npm create:*)",
+      "Bash(cp:*)",
+      "Bash(cd /Users/chaithanyakamath/development/getsbetter && npm install 2>&1)",
+      "Bash(npm install:*)",
+      "Bash(npm run:*)",
+      "Bash(npx tsc:*)",
+      "Bash(cd:*)"
+    ]
+  }
+}
