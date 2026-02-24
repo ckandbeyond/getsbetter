@@ -1,51 +1,11 @@
-import { useState, useEffect } from 'react'
 import SectionWrapper from '../shared/SectionWrapper'
 import ScrollReveal from '../shared/ScrollReveal'
 import Button from '../shared/Button'
 import { book } from '../../data/book'
-import { redirectToCheckout, stripeConfigured } from '../../lib/stripe'
+
+const GUMROAD_URL = 'https://chaithanyakamath.gumroad.com/l/itgetsbetter'
 
 export default function Purchase() {
-  const [loading, setLoading] = useState(false)
-  const [message, setMessage] = useState<{ type: 'success' | 'error'; text: string } | null>(null)
-
-  // Check URL params for success/cancel
-  useEffect(() => {
-    const params = new URLSearchParams(window.location.search)
-    if (params.get('success') === 'true') {
-      setMessage({
-        type: 'success',
-        text: 'Thank you for your purchase! You\'ll receive a confirmation email shortly.',
-      })
-      window.history.replaceState({}, '', window.location.pathname)
-    }
-    if (params.get('canceled') === 'true') {
-      setMessage({
-        type: 'error',
-        text: 'Order was canceled. Feel free to try again when you\'re ready.',
-      })
-      window.history.replaceState({}, '', window.location.pathname)
-    }
-  }, [])
-
-  async function handleBuy() {
-    if (!stripeConfigured) {
-      setMessage({
-        type: 'error',
-        text: 'Online ordering coming soon! In the meantime, please contact us at hello@getsbetter.org.',
-      })
-      return
-    }
-
-    setLoading(true)
-    setMessage(null)
-    const result = await redirectToCheckout()
-    if (result?.error) {
-      setMessage({ type: 'error', text: result.error })
-    }
-    setLoading(false)
-  }
-
   return (
     <SectionWrapper id="purchase">
       <ScrollReveal>
@@ -75,25 +35,19 @@ export default function Purchase() {
             </p>
 
             <div className="mt-8">
-              <Button onClick={handleBuy} size="lg" className="w-full md:w-auto">
-                {loading ? 'Redirecting...' : 'Buy Now'}
+              <Button
+                href={GUMROAD_URL}
+                size="lg"
+                className="w-full md:w-auto"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Buy Now
               </Button>
             </div>
 
-            {message && (
-              <div
-                className={`mt-4 rounded-lg p-4 text-sm ${
-                  message.type === 'success'
-                    ? 'bg-sage/10 text-sage'
-                    : 'bg-coral/10 text-coral'
-                }`}
-              >
-                {message.text}
-              </div>
-            )}
-
             <p className="mt-6 text-xs text-charcoal/40">
-              Secure checkout powered by Stripe. Shipping address collected at checkout.
+              Secure checkout powered by Gumroad. Shipping address collected at checkout.
             </p>
           </div>
         </div>

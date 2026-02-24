@@ -4,6 +4,8 @@ interface ButtonProps {
   variant?: 'primary' | 'secondary' | 'outline'
   size?: 'sm' | 'md' | 'lg'
   href?: string
+  target?: string
+  rel?: string
   className?: string
 }
 
@@ -13,6 +15,8 @@ export default function Button({
   variant = 'primary',
   size = 'md',
   href,
+  target,
+  rel,
   className = '',
 }: ButtonProps) {
   const base =
@@ -37,7 +41,7 @@ export default function Button({
 
   if (href) {
     return (
-      <a href={href} className={classes} onClick={onClick}>
+      <a href={href} className={classes} onClick={onClick} target={target} rel={rel}>
         {children}
       </a>
     )
