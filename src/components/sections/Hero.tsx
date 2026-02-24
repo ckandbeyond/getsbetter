@@ -19,18 +19,11 @@ export default function Hero() {
         {/* Book Cover */}
         <div className="flex-shrink-0 md:w-1/2">
           <div className="animate-float mx-auto max-w-sm">
-            <div className="aspect-[3/4] overflow-hidden rounded-2xl bg-peach/50 shadow-2xl">
-              {/* Placeholder for book cover image */}
-              <div className="flex h-full flex-col items-center justify-center p-8 text-center">
-                <span className="font-hand text-6xl text-coral">IGB</span>
-                <p className="mt-4 font-serif text-xl text-terracotta">
-                  {book.title}
-                </p>
-                <p className="mt-2 text-sm text-charcoal/50">
-                  Book cover image
-                </p>
-              </div>
-            </div>
+            <img
+              src="/images/it-gets-better-cover.png"
+              alt="It Gets Better — book cover"
+              className="aspect-[3/4] w-full rounded-2xl object-cover shadow-2xl"
+            />
           </div>
         </div>
 

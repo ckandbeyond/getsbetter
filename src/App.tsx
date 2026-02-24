@@ -4,7 +4,6 @@ import Hero from './components/sections/Hero'
 import AboutBook from './components/sections/AboutBook'
 import AboutAuthor from './components/sections/AboutAuthor'
 import Superpowers from './components/sections/Superpowers'
-import Gallery from './components/sections/Gallery'
 import Purchase from './components/sections/Purchase'
 
 export default function App() {
@@ -16,7 +15,6 @@ export default function App() {
         <AboutBook />
         <AboutAuthor />
         <Superpowers />
-        <Gallery />
         <Purchase />
       </main>
       <Footer />

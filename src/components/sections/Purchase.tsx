@@ -47,19 +47,16 @@ export default function Purchase() {
   }
 
   return (
-    <SectionWrapper id="purchase" alt>
+    <SectionWrapper id="purchase">
       <ScrollReveal>
         <div className="flex flex-col items-center gap-12 md:flex-row md:justify-center md:gap-16">
           {/* Book cover */}
           <div className="flex-shrink-0">
-            <div className="aspect-[3/4] w-64 overflow-hidden rounded-2xl bg-cream shadow-xl">
-              <div className="flex h-full flex-col items-center justify-center p-6 text-center">
-                <span className="font-hand text-5xl text-coral">IGB</span>
-                <p className="mt-3 font-serif text-lg text-terracotta">
-                  {book.title}
-                </p>
-              </div>
-            </div>
+            <img
+              src="/images/it-gets-better-cover.png"
+              alt="It Gets Better — book cover"
+              className="aspect-[3/4] w-64 rounded-2xl object-cover shadow-xl"
+            />
           </div>
 
           {/* Purchase details */}

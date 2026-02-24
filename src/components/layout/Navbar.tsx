@@ -6,7 +6,6 @@ import Button from '../shared/Button'
 const NAV_LINKS = [
   { id: 'about', label: 'About' },
   { id: 'superpowers', label: 'Superpowers' },
-  { id: 'gallery', label: 'Gallery' },
   { id: 'purchase', label: 'Buy' },
 ]
 

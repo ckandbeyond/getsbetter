@@ -34,13 +34,14 @@ export default function AboutAuthor() {
             </blockquote>
           </div>
 
-          {/* Author photo placeholder */}
+          {/* Author photo */}
           <div className="order-1 md:order-2">
-            <div className="mx-auto aspect-[4/5] max-w-sm overflow-hidden rounded-2xl bg-peach/50 shadow-lg">
-              <div className="flex h-full items-center justify-center text-charcoal/30">
-                <span className="text-sm">Author photo</span>
-              </div>
-            </div>
+            <img
+              src="/images/author-photo.jpg"
+              alt="Agnya Kamath, author of It Gets Better"
+              className="mx-auto aspect-[4/5] max-w-sm rounded-2xl object-cover shadow-lg"
+              loading="lazy"
+            />
           </div>
         </div>
       </ScrollReveal>

@@ -10,14 +10,13 @@ export default function AboutBook() {
           {/* Illustration previews */}
           <div className="grid grid-cols-2 gap-4">
             {[1, 2, 3, 4].map((i) => (
-              <div
+              <img
                 key={i}
-                className="aspect-square overflow-hidden rounded-xl bg-cream shadow-md"
-              >
-                <div className="flex h-full items-center justify-center text-charcoal/30">
-                  <span className="text-sm">Interior page {i}</span>
-                </div>
-              </div>
+                src={`/images/interior-page-${i}.png`}
+                alt={`Interior page ${i} from It Gets Better`}
+                className="aspect-square rounded-xl object-cover shadow-md"
+                loading="lazy"
+              />
             ))}
           </div>
 

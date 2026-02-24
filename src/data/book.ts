@@ -15,6 +15,6 @@ export const book = {
   description:
     'It Gets Better is a heartwarming children\'s picture book that celebrates the incredible superpowers hidden within every child who has faced adversity. Through beautiful watercolor illustrations and gentle storytelling, seven magical animals reveal that scars tell stories of strength, resilience, and transformation.',
   longDescription:
-    'Written by Agnya Kamath, a burn survivor herself, this book is a love letter to every child who has ever felt different. Each page pairs a real animal superpower — from the axolotl\'s ability to regenerate to the butterfly\'s magnificent transformation — with the quiet, extraordinary strengths that caregivers nurture in the children they love.',
+    'Written by Agnya Kamath, a burn survivor herself, this book is a love letter to every child who has ever felt different. Each page pairs a real animal superpower — from the snake\'s ability to shed its skin to the elephant\'s unconditional love — with the quiet, extraordinary strengths that caregivers nurture in the children they love.',
   buyUrl: '/api/create-checkout-session',
 }
